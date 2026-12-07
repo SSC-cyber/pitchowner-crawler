@@ -1,0 +1,18 @@
+{
+  "key": "clinics_healthcare",
+  "label": "Clinics, physio and chiropractors",
+  "osm_tags": [
+    "amenity=clinic",
+    "amenity=doctors",
+    "healthcare=physiotherapist",
+    "healthcare=chiropractor",
+    "healthcare=alternative",
+    "healthcare=psychotherapist"
+  ],
+  "contact_labels": [
+    "owner",
+    "practice manager",
+    "founder"
+  ],
+  "pitch_angle": "Help private clinics fill appointment books"
+}

@@ -1,0 +1,9 @@
+{
+  "key": "coaches_consultants",
+  "label": "Coaches and consultants",
+  "osm_tags": ["office=consulting", "office=coaching"],
+  "needs_other_source": true,
+  "other_source_note": "Online coaches are rarely on OpenStreetMap. Add a second importer that reads licence-checked directories or seed lists of coach websites, then run the same crawl, extract and verify stages. Do NOT scrape Instagram or LinkedIn: read the profile links coaches publish on their own sites and link-in-bio pages instead.",
+  "contact_labels": ["owner", "founder", "coach", "consultant"],
+  "pitch_angle": "Help coaches and consultants get booked calls and clients"
+}

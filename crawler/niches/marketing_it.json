@@ -1,0 +1,18 @@
+{
+  "key": "marketing_it",
+  "label": "Marketing agencies and IT companies",
+  "osm_tags": [
+    "office=advertising_agency",
+    "office=marketing",
+    "office=it",
+    "office=web_design",
+    "office=consulting"
+  ],
+  "contact_labels": [
+    "founder",
+    "owner",
+    "managing director",
+    "ceo"
+  ],
+  "pitch_angle": "Help agencies and IT firms land more retainers"
+}

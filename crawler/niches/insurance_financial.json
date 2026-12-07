@@ -1,0 +1,17 @@
+{
+  "key": "insurance_financial",
+  "label": "Insurance and financial advisers",
+  "osm_tags": [
+    "office=insurance",
+    "office=financial",
+    "office=financial_advisor",
+    "office=mortgage_broker"
+  ],
+  "contact_labels": [
+    "owner",
+    "principal",
+    "agency owner",
+    "founder"
+  ],
+  "pitch_angle": "Help advisers and agencies book more client meetings"
+}

@@ -1,0 +1,17 @@
+{
+  "key": "auto_services",
+  "label": "Auto repair and car dealers",
+  "osm_tags": [
+    "shop=car_repair",
+    "shop=car",
+    "shop=tyres",
+    "amenity=car_wash",
+    "shop=car_parts"
+  ],
+  "contact_labels": [
+    "owner",
+    "general manager",
+    "service manager"
+  ],
+  "pitch_angle": "Help garages and dealers book more service jobs and sales"
+}

@@ -1,0 +1,18 @@
+{
+  "key": "retail_boutiques",
+  "label": "Boutiques, jewellers and furniture",
+  "osm_tags": [
+    "shop=clothes",
+    "shop=jewelry",
+    "shop=furniture",
+    "shop=gift",
+    "shop=boutique",
+    "shop=interior_decoration"
+  ],
+  "contact_labels": [
+    "owner",
+    "founder",
+    "store manager"
+  ],
+  "pitch_angle": "Help independent shops grow sales"
+}

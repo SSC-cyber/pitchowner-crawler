@@ -1,0 +1,70 @@
+name: Crawl cities
+
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Max websites to crawl per niche per city"
+        default: "100"
+      list:
+        description: "City list file: cities.json, cities2.json or cities3.json (outside the US)"
+        default: "cities2.json"
+      niches:
+        description: "Niches to crawl: all, or space-separated keys (e.g. salons_barbers legal_accounting)"
+        default: "all"
+      only:
+        description: "Optional: only these cities, comma-separated (blank = all in cities.json)"
+        default: ""
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: m
+        env:
+          ONLY: ${{ inputs.only }}
+          LIST: ${{ inputs.list }}
+        run: |
+          if [ -z "$ONLY" ]; then
+            M=$(jq -c '{include: .}' "crawler/$LIST")
+          else
+            M=$(jq -c --arg only "$ONLY" '($only | split(",") | map(gsub("^\\s+|\\s+$";""))) as $o | {include: [ .[] | select(.city as $c | $o | index($c)) ]}' "crawler/$LIST")
+          fi
+          echo "matrix=$M" >> "$GITHUB_OUTPUT"
+
+  crawl:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix: ${{ fromJSON(needs.prepare.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r crawler/requirements.txt
+      - name: Stagger start (be polite to the map server)
+        run: sleep $((RANDOM % 240))
+      - name: Crawl ${{ matrix.city }}
+        working-directory: crawler
+        env:
+          CITY: ${{ matrix.city }}
+          STATE: ${{ matrix.state }}
+          COUNTRY: ${{ matrix.country }}
+          SLUG: ${{ matrix.slug }}
+          LIMIT: ${{ inputs.limit }}
+          NICHES: ${{ inputs.niches }}
+        run: |
+          timeout 270m python run_city.py --city "$CITY" --state "$STATE" --country "$COUNTRY" --niches ${NICHES} --limit "$LIMIT" --db "$SLUG.db" || true
+      - name: Send this city to PitchOwner
+        continue-on-error: true
+        env:
+          BIZ_IMPORT_URL: https://pitchowner.com/api/public/import-businesses
+          IMPORT_TOKEN: ${{ secrets.IMPORT_TOKEN }}
+        run: python crawler/push_businesses.py crawler/${{ matrix.slug }}.db

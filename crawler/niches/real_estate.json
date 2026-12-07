@@ -1,0 +1,7 @@
+{
+  "key": "real_estate",
+  "label": "Real estate and property",
+  "osm_tags": ["office=estate_agent", "office=property_management", "office=real_estate_agent"],
+  "contact_labels": ["owner", "broker", "team lead", "founder"],
+  "pitch_angle": "Help agents and brokerages generate listings and buyer leads"
+}

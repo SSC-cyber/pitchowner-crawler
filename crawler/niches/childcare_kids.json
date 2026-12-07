@@ -1,0 +1,16 @@
+{
+  "key": "childcare_kids",
+  "label": "Childcare, nurseries and kids' activities",
+  "osm_tags": [
+    "amenity=kindergarten",
+    "amenity=childcare",
+    "leisure=playground_centre",
+    "shop=toys"
+  ],
+  "contact_labels": [
+    "owner",
+    "director",
+    "manager"
+  ],
+  "pitch_angle": "Help childcare and kids' businesses fill places"
+}

@@ -1,0 +1,18 @@
+{
+  "key": "events_wedding",
+  "label": "Weddings, events and photographers",
+  "osm_tags": [
+    "shop=wedding",
+    "craft=caterer",
+    "shop=florist",
+    "craft=photographer",
+    "office=photographer",
+    "office=event_organiser"
+  ],
+  "contact_labels": [
+    "owner",
+    "founder",
+    "director"
+  ],
+  "pitch_angle": "Help event businesses book more weddings and events"
+}

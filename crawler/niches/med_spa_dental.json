@@ -1,0 +1,7 @@
+{
+  "key": "med_spa_dental",
+  "label": "Med spas, dental and clinics",
+  "osm_tags": ["amenity=dentist", "healthcare=dentist", "shop=beauty", "healthcare=alternative", "amenity=clinic"],
+  "contact_labels": ["owner", "practice manager", "office manager", "founder"],
+  "pitch_angle": "Help practices book more new patients and consultations"
+}

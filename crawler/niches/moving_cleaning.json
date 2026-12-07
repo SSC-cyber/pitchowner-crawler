@@ -1,0 +1,17 @@
+{
+  "key": "moving_cleaning",
+  "label": "Moving, storage and cleaning",
+  "osm_tags": [
+    "office=moving_company",
+    "shop=storage_rental",
+    "shop=dry_cleaning",
+    "shop=laundry",
+    "craft=cleaning"
+  ],
+  "contact_labels": [
+    "owner",
+    "founder",
+    "operations manager"
+  ],
+  "pitch_angle": "Help moving and cleaning firms book more jobs"
+}

@@ -1,0 +1,40 @@
+name: Harvest YouTube coaches (free)
+on:
+  schedule:
+    - cron: "17 6 * * *"   # every day 07:17 Lagos time, uses that day's free quota
+  workflow_dispatch:
+    inputs:
+      units:
+        description: "Daily quota to spend (max 10000 per day, free)"
+        default: "9500"
+      pages_per_keyword:
+        description: "Result pages per keyword (each page = 50 channels, 100 units)"
+        default: "1"
+      min_subs:
+        default: "1000"
+      max_subs:
+        default: "250000"
+permissions:
+  contents: read
+jobs:
+  harvest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Harvest
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          UNITS: ${{ inputs.units || '9500' }}
+          PAGES_PER_KEYWORD: ${{ inputs.pages_per_keyword || '1' }}
+          MIN_SUBS: ${{ inputs.min_subs || '1000' }}
+          MAX_SUBS: ${{ inputs.max_subs || '250000' }}
+        run: python crawler/yt_harvest.py
+      - name: Send to PitchOwner
+        env:
+          IMPORT_URL: ${{ secrets.IMPORT_URL }}
+          IMPORT_TOKEN: ${{ secrets.IMPORT_TOKEN }}
+        run: python crawler/push_import.py yt_coaches.csv

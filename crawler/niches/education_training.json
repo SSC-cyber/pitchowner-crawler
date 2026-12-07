@@ -1,0 +1,18 @@
+{
+  "key": "education_training",
+  "label": "Tutoring, language and driving schools",
+  "osm_tags": [
+    "amenity=driving_school",
+    "amenity=language_school",
+    "amenity=music_school",
+    "amenity=prep_school",
+    "amenity=training"
+  ],
+  "contact_labels": [
+    "owner",
+    "director",
+    "founder",
+    "principal"
+  ],
+  "pitch_angle": "Help schools and training centres enrol more students"
+}

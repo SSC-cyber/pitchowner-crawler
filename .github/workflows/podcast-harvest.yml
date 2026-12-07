@@ -1,0 +1,37 @@
+name: Harvest podcast coaches (free)
+on:
+  schedule:
+    - cron: "40 5 * * *"   # every day, free, no key needed
+  workflow_dispatch:
+    inputs:
+      requests:
+        description: "Apple search requests to make (each returns up to 200 shows)"
+        default: "60"
+      offset:
+        description: "Start position in the query list (-1 = rotate by date)"
+        default: "-1"
+      push:
+        description: "yes = send results to PitchOwner, no = dry run"
+        default: "yes"
+permissions:
+  contents: read
+jobs:
+  harvest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Harvest podcasts
+        env:
+          REQUESTS: ${{ inputs.requests || '60' }}
+          OFFSET: ${{ inputs.offset || '-1' }}
+        run: python crawler/podcast_harvest.py
+      - name: Send to PitchOwner
+        if: inputs.push != 'no'
+        env:
+          BIZ_IMPORT_URL: https://pitchowner.com/api/public/import-businesses
+          IMPORT_TOKEN: ${{ secrets.IMPORT_TOKEN }}
+        run: python crawler/push_csv_businesses.py podcasts.csv

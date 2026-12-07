@@ -1,0 +1,17 @@
+{
+  "key": "salons_barbers",
+  "label": "Hair, beauty and barbers",
+  "osm_tags": [
+    "shop=hairdresser",
+    "shop=beauty",
+    "shop=barber",
+    "shop=tattoo",
+    "shop=nails"
+  ],
+  "contact_labels": [
+    "owner",
+    "founder",
+    "salon manager"
+  ],
+  "pitch_angle": "Help salons and barbers fill chairs and win repeat clients"
+}

@@ -1,0 +1,17 @@
+{
+  "key": "legal_accounting",
+  "label": "Lawyers and accountants",
+  "osm_tags": [
+    "office=lawyer",
+    "office=accountant",
+    "office=tax_advisor",
+    "office=notary"
+  ],
+  "contact_labels": [
+    "partner",
+    "founder",
+    "managing partner",
+    "owner"
+  ],
+  "pitch_angle": "Help law and accounting firms get more client enquiries"
+}

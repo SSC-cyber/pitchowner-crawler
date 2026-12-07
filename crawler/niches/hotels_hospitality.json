@@ -1,0 +1,17 @@
+{
+  "key": "hotels_hospitality",
+  "label": "Hotels, B&Bs and hostels",
+  "osm_tags": [
+    "tourism=hotel",
+    "tourism=guest_house",
+    "tourism=hostel",
+    "tourism=motel",
+    "tourism=apartment"
+  ],
+  "contact_labels": [
+    "owner",
+    "general manager",
+    "manager"
+  ],
+  "pitch_angle": "Help hotels and guest houses lift direct bookings"
+}

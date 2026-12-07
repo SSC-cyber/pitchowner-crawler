@@ -1,0 +1,7 @@
+{
+  "key": "fitness_wellness",
+  "label": "Fitness, health and wellness",
+  "osm_tags": ["leisure=fitness_centre", "sport=yoga", "sport=pilates", "sport=crossfit", "shop=massage", "leisure=sauna"],
+  "contact_labels": ["owner", "founder", "studio manager", "general manager"],
+  "pitch_angle": "Help studios and gyms fill classes and memberships"
+}

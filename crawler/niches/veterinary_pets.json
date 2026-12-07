@@ -1,0 +1,15 @@
+{
+  "key": "veterinary_pets",
+  "label": "Vets, pet shops and groomers",
+  "osm_tags": [
+    "amenity=veterinary",
+    "shop=pet",
+    "shop=pet_grooming"
+  ],
+  "contact_labels": [
+    "owner",
+    "practice manager",
+    "founder"
+  ],
+  "pitch_angle": "Help vets and pet businesses win new clients"
+}

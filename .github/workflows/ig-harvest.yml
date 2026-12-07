@@ -1,0 +1,47 @@
+name: Harvest Instagram coaches
+on:
+  workflow_dispatch:
+    inputs:
+      max_calls:
+        description: "API call budget (Basic plan: keep under 40 now; Pro: 14000)"
+        default: "14000"
+      max_searches:
+        description: "Keyword searches to run (0 = all ~60). Small test: 9"
+        default: "900"
+      search_offset:
+        description: "Skip the first N keyword searches (already done in earlier runs)"
+        default: "0"
+      min_followers:
+        default: "1000"
+      max_followers:
+        default: "250000"
+      related_path:
+        description: "Related profiles path, e.g. /related-profiles?id={id} (blank = off)"
+        default: ""
+permissions:
+  contents: read
+jobs:
+  harvest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Harvest
+        env:
+          RAPIDAPI_KEY: ${{ secrets.RAPIDAPI_KEY }}
+          MAX_CALLS: ${{ inputs.max_calls }}
+          MIN_FOLLOWERS: ${{ inputs.min_followers }}
+          MAX_FOLLOWERS: ${{ inputs.max_followers }}
+          RELATED_PATH: ${{ inputs.related_path }}
+          MAX_SEARCHES: ${{ inputs.max_searches }}
+          SEARCH_OFFSET: ${{ inputs.search_offset }}
+        run: python crawler/ig_harvest.py
+      - name: Send to PitchOwner
+        if: always()
+        env:
+          IMPORT_URL: ${{ secrets.IMPORT_URL }}
+          IMPORT_TOKEN: ${{ secrets.IMPORT_TOKEN }}
+        run: python crawler/push_import.py ig_coaches.csv

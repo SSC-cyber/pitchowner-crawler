@@ -1,0 +1,170 @@
+[
+ {
+  "city": "New York",
+  "state": "",
+  "country": "US",
+  "slug": "us-new-york"
+ },
+ {
+  "city": "San Francisco",
+  "state": "",
+  "country": "US",
+  "slug": "us-san-francisco"
+ },
+ {
+  "city": "Oakland",
+  "state": "",
+  "country": "US",
+  "slug": "us-oakland"
+ },
+ {
+  "city": "Pittsburgh",
+  "state": "",
+  "country": "US",
+  "slug": "us-pittsburgh"
+ },
+ {
+  "city": "Cincinnati",
+  "state": "",
+  "country": "US",
+  "slug": "us-cincinnati"
+ },
+ {
+  "city": "Honolulu",
+  "state": "",
+  "country": "US",
+  "slug": "us-honolulu"
+ },
+ {
+  "city": "Boise",
+  "state": "",
+  "country": "US",
+  "slug": "us-boise"
+ },
+ {
+  "city": "Cambridge",
+  "state": "",
+  "country": "GB",
+  "slug": "gb-cambridge"
+ },
+ {
+  "city": "Oxford",
+  "state": "",
+  "country": "GB",
+  "slug": "gb-oxford"
+ },
+ {
+  "city": "Brighton",
+  "state": "",
+  "country": "GB",
+  "slug": "gb-brighton"
+ },
+ {
+  "city": "Southampton",
+  "state": "",
+  "country": "GB",
+  "slug": "gb-southampton"
+ },
+ {
+  "city": "Leicester",
+  "state": "",
+  "country": "GB",
+  "slug": "gb-leicester"
+ },
+ {
+  "city": "Aberdeen",
+  "state": "",
+  "country": "GB",
+  "slug": "gb-aberdeen"
+ },
+ {
+  "city": "Canberra",
+  "state": "",
+  "country": "AU",
+  "slug": "au-canberra"
+ },
+ {
+  "city": "Wollongong",
+  "state": "",
+  "country": "AU",
+  "slug": "au-wollongong"
+ },
+ {
+  "city": "Zurich",
+  "state": "",
+  "country": "CH",
+  "slug": "ch-zurich"
+ },
+ {
+  "city": "Geneva",
+  "state": "",
+  "country": "CH",
+  "slug": "ch-geneva"
+ },
+ {
+  "city": "Oslo",
+  "state": "",
+  "country": "NO",
+  "slug": "no-oslo"
+ },
+ {
+  "city": "Stockholm",
+  "state": "",
+  "country": "SE",
+  "slug": "se-stockholm"
+ },
+ {
+  "city": "Copenhagen",
+  "state": "",
+  "country": "DK",
+  "slug": "dk-copenhagen"
+ },
+ {
+  "city": "Munich",
+  "state": "",
+  "country": "DE",
+  "slug": "de-munich"
+ },
+ {
+  "city": "Hamburg",
+  "state": "",
+  "country": "DE",
+  "slug": "de-hamburg"
+ },
+ {
+  "city": "Frankfurt",
+  "state": "",
+  "country": "DE",
+  "slug": "de-frankfurt"
+ },
+ {
+  "city": "Rotterdam",
+  "state": "",
+  "country": "NL",
+  "slug": "nl-rotterdam"
+ },
+ {
+  "city": "Hong Kong",
+  "state": "",
+  "country": "HK",
+  "slug": "hk-hong-kong"
+ },
+ {
+  "city": "Tel Aviv",
+  "state": "",
+  "country": "IL",
+  "slug": "il-tel-aviv"
+ },
+ {
+  "city": "Doha",
+  "state": "",
+  "country": "QA",
+  "slug": "qa-doha"
+ },
+ {
+  "city": "Riyadh",
+  "state": "",
+  "country": "SA",
+  "slug": "sa-riyadh"
+ }
+]

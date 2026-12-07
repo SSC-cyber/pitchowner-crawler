@@ -1,0 +1,16 @@
+{
+  "key": "coworking_travel",
+  "label": "Coworking spaces and travel agents",
+  "osm_tags": [
+    "amenity=coworking_space",
+    "office=coworking",
+    "shop=travel_agency",
+    "office=travel_agent"
+  ],
+  "contact_labels": [
+    "owner",
+    "founder",
+    "manager"
+  ],
+  "pitch_angle": "Help coworking spaces and travel agents win new members and bookings"
+}

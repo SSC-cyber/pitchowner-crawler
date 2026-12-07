@@ -1,0 +1,164 @@
+[
+ {
+  "city": "Dublin",
+  "state": "",
+  "country": "IE",
+  "slug": "ie-dublin"
+ },
+ {
+  "city": "Cork",
+  "state": "",
+  "country": "IE",
+  "slug": "ie-cork"
+ },
+ {
+  "city": "Galway",
+  "state": "",
+  "country": "IE",
+  "slug": "ie-galway"
+ },
+ {
+  "city": "Auckland",
+  "state": "",
+  "country": "NZ",
+  "slug": "nz-auckland"
+ },
+ {
+  "city": "Wellington",
+  "state": "",
+  "country": "NZ",
+  "slug": "nz-wellington"
+ },
+ {
+  "city": "Christchurch",
+  "state": "",
+  "country": "NZ",
+  "slug": "nz-christchurch"
+ },
+ {
+  "city": "Dubai",
+  "state": "",
+  "country": "AE",
+  "slug": "ae-dubai"
+ },
+ {
+  "city": "Abu Dhabi",
+  "state": "",
+  "country": "AE",
+  "slug": "ae-abu-dhabi"
+ },
+ {
+  "city": "Cape Town",
+  "state": "",
+  "country": "ZA",
+  "slug": "za-cape-town"
+ },
+ {
+  "city": "Johannesburg",
+  "state": "",
+  "country": "ZA",
+  "slug": "za-johannesburg"
+ },
+ {
+  "city": "Durban",
+  "state": "",
+  "country": "ZA",
+  "slug": "za-durban"
+ },
+ {
+  "city": "Lagos",
+  "state": "",
+  "country": "NG",
+  "slug": "ng-lagos"
+ },
+ {
+  "city": "Abuja",
+  "state": "",
+  "country": "NG",
+  "slug": "ng-abuja"
+ },
+ {
+  "city": "Nairobi",
+  "state": "",
+  "country": "KE",
+  "slug": "ke-nairobi"
+ },
+ {
+  "city": "Accra",
+  "state": "",
+  "country": "GH",
+  "slug": "gh-accra"
+ },
+ {
+  "city": "Singapore",
+  "state": "",
+  "country": "SG",
+  "slug": "sg-singapore"
+ },
+ {
+  "city": "Kuala Lumpur",
+  "state": "",
+  "country": "MY",
+  "slug": "my-kuala-lumpur"
+ },
+ {
+  "city": "Mumbai",
+  "state": "",
+  "country": "IN",
+  "slug": "in-mumbai"
+ },
+ {
+  "city": "Bengaluru",
+  "state": "",
+  "country": "IN",
+  "slug": "in-bengaluru"
+ },
+ {
+  "city": "Delhi",
+  "state": "",
+  "country": "IN",
+  "slug": "in-delhi"
+ },
+ {
+  "city": "Cardiff",
+  "state": "",
+  "country": "GB",
+  "slug": "gb-cardiff"
+ },
+ {
+  "city": "Belfast",
+  "state": "",
+  "country": "GB",
+  "slug": "gb-belfast"
+ },
+ {
+  "city": "Newcastle upon Tyne",
+  "state": "",
+  "country": "GB",
+  "slug": "gb-newcastle"
+ },
+ {
+  "city": "Berlin",
+  "state": "",
+  "country": "DE",
+  "slug": "de-berlin"
+ },
+ {
+  "city": "Amsterdam",
+  "state": "",
+  "country": "NL",
+  "slug": "nl-amsterdam"
+ },
+ {
+  "city": "Barcelona",
+  "state": "",
+  "country": "ES",
+  "slug": "es-barcelona"
+ },
+ {
+  "city": "Lisbon",
+  "state": "",
+  "country": "PT",
+  "slug": "pt-lisbon"
+ }
+]

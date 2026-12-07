@@ -1,0 +1,230 @@
+[
+ {
+  "city": "Brisbane",
+  "state": "Queensland",
+  "country": "AU",
+  "slug": "au-brisbane"
+ },
+ {
+  "city": "Vancouver",
+  "state": "British Columbia",
+  "country": "CA",
+  "slug": "ca-vancouver"
+ },
+ {
+  "city": "Edinburgh",
+  "state": "Scotland",
+  "country": "GB",
+  "slug": "gb-edinburgh"
+ },
+ {
+  "city": "Glasgow",
+  "state": "Scotland",
+  "country": "GB",
+  "slug": "gb-glasgow"
+ },
+ {
+  "city": "Sydney",
+  "state": "New South Wales",
+  "country": "AU",
+  "slug": "au-sydney"
+ },
+ {
+  "city": "London",
+  "state": "England",
+  "country": "GB",
+  "slug": "gb-london"
+ },
+ {
+  "city": "Houston",
+  "state": "Texas",
+  "country": "US",
+  "slug": "us-houston"
+ },
+ {
+  "city": "San Antonio",
+  "state": "Texas",
+  "country": "US",
+  "slug": "us-san-antonio"
+ },
+ {
+  "city": "Raleigh",
+  "state": "North Carolina",
+  "country": "US",
+  "slug": "us-raleigh"
+ },
+ {
+  "city": "Tampa",
+  "state": "Florida",
+  "country": "US",
+  "slug": "us-tampa"
+ },
+ {
+  "city": "Jacksonville",
+  "state": "Florida",
+  "country": "US",
+  "slug": "us-jacksonville"
+ },
+ {
+  "city": "Scottsdale",
+  "state": "Arizona",
+  "country": "US",
+  "slug": "us-scottsdale"
+ },
+ {
+  "city": "Las Vegas",
+  "state": "Nevada",
+  "country": "US",
+  "slug": "us-las-vegas"
+ },
+ {
+  "city": "Los Angeles",
+  "state": "California",
+  "country": "US",
+  "slug": "us-los-angeles"
+ },
+ {
+  "city": "San Jose",
+  "state": "California",
+  "country": "US",
+  "slug": "us-san-jose"
+ },
+ {
+  "city": "Sacramento",
+  "state": "California",
+  "country": "US",
+  "slug": "us-sacramento"
+ },
+ {
+  "city": "Portland",
+  "state": "Oregon",
+  "country": "US",
+  "slug": "us-portland"
+ },
+ {
+  "city": "Salt Lake City",
+  "state": "Utah",
+  "country": "US",
+  "slug": "us-salt-lake-city"
+ },
+ {
+  "city": "Minneapolis",
+  "state": "Minnesota",
+  "country": "US",
+  "slug": "us-minneapolis"
+ },
+ {
+  "city": "Columbus",
+  "state": "Ohio",
+  "country": "US",
+  "slug": "us-columbus"
+ },
+ {
+  "city": "Indianapolis",
+  "state": "Indiana",
+  "country": "US",
+  "slug": "us-indianapolis"
+ },
+ {
+  "city": "Kansas City",
+  "state": "Missouri",
+  "country": "US",
+  "slug": "us-kansas-city"
+ },
+ {
+  "city": "St. Louis",
+  "state": "Missouri",
+  "country": "US",
+  "slug": "us-st-louis"
+ },
+ {
+  "city": "Philadelphia",
+  "state": "Pennsylvania",
+  "country": "US",
+  "slug": "us-philadelphia"
+ },
+ {
+  "city": "Boston",
+  "state": "Massachusetts",
+  "country": "US",
+  "slug": "us-boston"
+ },
+ {
+  "city": "Baltimore",
+  "state": "Maryland",
+  "country": "US",
+  "slug": "us-baltimore"
+ },
+ {
+  "city": "Washington",
+  "state": "District of Columbia",
+  "country": "US",
+  "slug": "us-washington"
+ },
+ {
+  "city": "Detroit",
+  "state": "Michigan",
+  "country": "US",
+  "slug": "us-detroit"
+ },
+ {
+  "city": "Mississauga",
+  "state": "Ontario",
+  "country": "CA",
+  "slug": "ca-mississauga"
+ },
+ {
+  "city": "Hamilton",
+  "state": "Ontario",
+  "country": "CA",
+  "slug": "ca-hamilton"
+ },
+ {
+  "city": "Edmonton",
+  "state": "Alberta",
+  "country": "CA",
+  "slug": "ca-edmonton"
+ },
+ {
+  "city": "Winnipeg",
+  "state": "Manitoba",
+  "country": "CA",
+  "slug": "ca-winnipeg"
+ },
+ {
+  "city": "Montreal",
+  "state": "Quebec",
+  "country": "CA",
+  "slug": "ca-montreal"
+ },
+ {
+  "city": "Liverpool",
+  "state": "England",
+  "country": "GB",
+  "slug": "gb-liverpool"
+ },
+ {
+  "city": "Sheffield",
+  "state": "England",
+  "country": "GB",
+  "slug": "gb-sheffield"
+ },
+ {
+  "city": "Nottingham",
+  "state": "England",
+  "country": "GB",
+  "slug": "gb-nottingham"
+ },
+ {
+  "city": "Adelaide",
+  "state": "South Australia",
+  "country": "AU",
+  "slug": "au-adelaide"
+ },
+ {
+  "city": "Gold Coast",
+  "state": "Queensland",
+  "country": "AU",
+  "slug": "au-gold-coast"
+ }
+]

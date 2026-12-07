@@ -1,0 +1,7 @@
+{
+  "key": "home_services",
+  "label": "Home services and contractors",
+  "osm_tags": ["craft=roofer", "craft=hvac", "craft=plumber", "craft=electrician", "craft=painter", "craft=gardener", "craft=carpenter", "craft=window_construction", "craft=builder"],
+  "contact_labels": ["owner", "founder", "office manager", "operations manager"],
+  "pitch_angle": "Help contractors book more jobs and estimates"
+}

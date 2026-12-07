@@ -1,0 +1,17 @@
+{
+  "key": "restaurants_cafes",
+  "label": "Restaurants, cafes and bars",
+  "osm_tags": [
+    "amenity=restaurant",
+    "amenity=cafe",
+    "amenity=bar",
+    "amenity=pub",
+    "amenity=fast_food"
+  ],
+  "contact_labels": [
+    "owner",
+    "general manager",
+    "manager"
+  ],
+  "pitch_angle": "Help restaurants and cafes fill tables and grow bookings"
+}
