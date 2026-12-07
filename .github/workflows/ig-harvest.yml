@@ -42,6 +42,6 @@ jobs:
       - name: Send to PitchOwner
         if: always()
         env:
-          IMPORT_URL: ${{ secrets.IMPORT_URL }}
+          IMPORT_URL: https://pitchowner.com/api/public/import-creators
           IMPORT_TOKEN: ${{ secrets.IMPORT_TOKEN }}
         run: python crawler/push_import.py ig_coaches.csv
