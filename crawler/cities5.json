@@ -1,0 +1,200 @@
+[
+{
+"city": "Memphis",
+"state": "Tennessee",
+"country": "US",
+"slug": "us-memphis"
+},
+{
+"city": "Louisville",
+"state": "Kentucky",
+"country": "US",
+"slug": "us-louisville"
+},
+{
+"city": "Milwaukee",
+"state": "Wisconsin",
+"country": "US",
+"slug": "us-milwaukee"
+},
+{
+"city": "Albuquerque",
+"state": "New Mexico",
+"country": "US",
+"slug": "us-albuquerque"
+},
+{
+"city": "Tucson",
+"state": "Arizona",
+"country": "US",
+"slug": "us-tucson"
+},
+{
+"city": "Fresno",
+"state": "California",
+"country": "US",
+"slug": "us-fresno"
+},
+{
+"city": "Cleveland",
+"state": "Ohio",
+"country": "US",
+"slug": "us-cleveland"
+},
+{
+"city": "New Orleans",
+"state": "Louisiana",
+"country": "US",
+"slug": "us-new-orleans"
+},
+{
+"city": "Richmond",
+"state": "Virginia",
+"country": "US",
+"slug": "us-richmond"
+},
+{
+"city": "Omaha",
+"state": "Nebraska",
+"country": "US",
+"slug": "us-omaha"
+},
+{
+"city": "Oklahoma City",
+"state": "Oklahoma",
+"country": "US",
+"slug": "us-oklahoma-city"
+},
+{
+"city": "Tulsa",
+"state": "Oklahoma",
+"country": "US",
+"slug": "us-tulsa"
+},
+{
+"city": "Birmingham",
+"state": "Alabama",
+"country": "US",
+"slug": "us-birmingham"
+},
+{
+"city": "Buffalo",
+"state": "New York",
+"country": "US",
+"slug": "us-buffalo"
+},
+{
+"city": "Rochester",
+"state": "New York",
+"country": "US",
+"slug": "us-rochester"
+},
+{
+"city": "Providence",
+"state": "Rhode Island",
+"country": "US",
+"slug": "us-providence"
+},
+{
+"city": "Hartford",
+"state": "Connecticut",
+"country": "US",
+"slug": "us-hartford"
+},
+{
+"city": "Charleston",
+"state": "South Carolina",
+"country": "US",
+"slug": "us-charleston"
+},
+{
+"city": "Savannah",
+"state": "Georgia",
+"country": "US",
+"slug": "us-savannah"
+},
+{
+"city": "Madison",
+"state": "Wisconsin",
+"country": "US",
+"slug": "us-madison"
+},
+{
+"city": "Des Moines",
+"state": "Iowa",
+"country": "US",
+"slug": "us-des-moines"
+},
+{
+"city": "Little Rock",
+"state": "Arkansas",
+"country": "US",
+"slug": "us-little-rock"
+},
+{
+"city": "Anchorage",
+"state": "Alaska",
+"country": "US",
+"slug": "us-anchorage"
+},
+{
+"city": "Newcastle upon Tyne",
+"state": "",
+"country": "GB",
+"slug": "gb-newcastle-upon-tyne"
+},
+{
+"city": "Halifax",
+"state": "Nova Scotia",
+"country": "CA",
+"slug": "ca-halifax"
+},
+{
+"city": "Victoria",
+"state": "British Columbia",
+"country": "CA",
+"slug": "ca-victoria"
+},
+{
+"city": "Newcastle",
+"state": "New South Wales",
+"country": "AU",
+"slug": "au-newcastle"
+},
+{
+"city": "Hobart",
+"state": "Tasmania",
+"country": "AU",
+"slug": "au-hobart"
+},
+{
+"city": "Pretoria",
+"state": "",
+"country": "ZA",
+"slug": "za-pretoria"
+},
+{
+"city": "Bangalore",
+"state": "",
+"country": "IN",
+"slug": "in-bangalore"
+},
+{
+"city": "Paris",
+"state": "",
+"country": "FR",
+"slug": "fr-paris"
+},
+{
+"city": "Madrid",
+"state": "",
+"country": "ES",
+"slug": "es-madrid"
+},
+{
+"city": "Milan",
+"state": "",
+"country": "IT",
+"slug": "it-milan"
+}
+]
